@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use Project EON in academic research or teaching, please cite it as below."
+title: "EON: Energy Operation Network — Academic Smart Grid Research Workstation"
+version: "1.0.0"
+date-released: "2026-12-15"
+authors:
+  - family-names: "Kumar"
+    given-names: "Prince"
+repository-code: "https://github.com/iamprince3/EON"
+keywords:
+  - power-systems
+  - smart-grid
+  - optimal-power-flow
+  - load-frequency-control
+  - energy-management
+  - renewable-integration

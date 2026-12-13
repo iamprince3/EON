@@ -1,0 +1,156 @@
+{
+  "toolchain": {
+    "os": "Windows",
+    "python": "3.12.10",
+    "pandapower": "3.5.6",
+    "numpy": "2.4.6",
+    "scipy": "1.18.1"
+  },
+  "method": "One warm-up, three CPU wall-clock runs without tracing (median), then one independent tracemalloc run for Python allocations only. Local measurements, not guarantees.",
+  "ac_pf_oracle": [
+    {
+      "case": "case9",
+      "convergence": "CONVERGED",
+      "max_v_diff_pu": 3.3306690738754696e-16,
+      "max_ang_diff_deg": 1.7763568394002505e-15,
+      "max_branch_pf_diff_mw": 0.0,
+      "p_loss_diff_mw": 3.197442310920451e-14,
+      "ybus_max_diff_pu": 3.552713678800501e-15
+    },
+    {
+      "case": "case14",
+      "convergence": "CONVERGED",
+      "max_v_diff_pu": 2.220446049250313e-16,
+      "max_ang_diff_deg": 1.7763568394002505e-15,
+      "max_branch_pf_diff_mw": 0.0,
+      "p_loss_diff_mw": 2.3092638912203256e-14,
+      "ybus_max_diff_pu": 7.32410687763558e-15
+    },
+    {
+      "case": "case39",
+      "convergence": "CONVERGED",
+      "max_v_diff_pu": 2.1094237467877974e-15,
+      "max_ang_diff_deg": 1.8740564655672642e-13,
+      "max_branch_pf_diff_mw": 0.0,
+      "p_loss_diff_mw": 1.1439738045737613e-12,
+      "ybus_max_diff_pu": 5.684341886080802e-14
+    }
+  ],
+  "case9_dc_opf_cost": {
+    "eon": 5216.0266077472725,
+    "pandapower": 5216.0266077472725,
+    "absolute_difference": 0.0
+  },
+  "synthetic_indragrid_12": {
+    "ems_optimality": "OPTIMAL",
+    "ems_feasibility": "FEASIBLE",
+    "ems_power_balance_mw": 5.684341886080802e-14,
+    "ems_energy_balance_mwh": 1.7053025658242404e-13,
+    "ems_bess_balance_mwh": 8.881784197001252e-14,
+    "seed": 42,
+    "strategy_status_cost": {
+      "S1": {
+        "feasibility": "FEASIBLE",
+        "optimality": "NOT_APPLICABLE",
+        "operating_cost": 20548041.852656685
+      },
+      "S2": {
+        "feasibility": "FEASIBLE",
+        "optimality": "OPTIMAL",
+        "operating_cost": 20192636.22700534
+      },
+      "S3": {
+        "feasibility": "FEASIBLE",
+        "optimality": "OPTIMAL",
+        "operating_cost": 20192636.22700534
+      },
+      "S4": {
+        "feasibility": "FEASIBLE",
+        "optimality": "NOT_APPLICABLE",
+        "operating_cost": 21508087.739666328
+      }
+    }
+  },
+  "performance": [
+    {
+      "case": "case39 AC-PF",
+      "median_cpu_wall_ms": 2.81,
+      "three_total_wall_ms": [
+        2.86,
+        2.81,
+        2.8
+      ],
+      "peak_separate_python_allocation_kib": 73.68
+    },
+    {
+      "case": "case39 DC-PF",
+      "median_cpu_wall_ms": 0.5,
+      "three_total_wall_ms": [
+        0.49,
+        0.5,
+        0.57
+      ],
+      "peak_separate_python_allocation_kib": 24.58
+    },
+    {
+      "case": "lfc_1area (60s horizon)",
+      "median_cpu_wall_ms": 36.14,
+      "three_total_wall_ms": [
+        36.14,
+        35.83,
+        36.9
+      ],
+      "peak_separate_python_allocation_kib": 139.13
+    },
+    {
+      "case": "lfc_2area (80s horizon)",
+      "median_cpu_wall_ms": 94.56,
+      "three_total_wall_ms": [
+        94.56,
+        94.0,
+        113.28
+      ],
+      "peak_separate_python_allocation_kib": 339.08
+    },
+    {
+      "case": "eld_3unit",
+      "median_cpu_wall_ms": 0.42,
+      "three_total_wall_ms": [
+        0.42,
+        0.41,
+        0.43
+      ],
+      "peak_separate_python_allocation_kib": 2.46
+    },
+    {
+      "case": "case9 DC-OPF",
+      "median_cpu_wall_ms": 3.48,
+      "three_total_wall_ms": [
+        3.48,
+        3.52,
+        3.13
+      ],
+      "peak_separate_python_allocation_kib": 60.65
+    },
+    {
+      "case": "IndraGrid-12 24h EMS",
+      "median_cpu_wall_ms": 13.62,
+      "three_total_wall_ms": [
+        14.34,
+        12.46,
+        13.62
+      ],
+      "peak_separate_python_allocation_kib": 117.0
+    },
+    {
+      "case": "IndraGrid-12 S1\u2013S4",
+      "median_cpu_wall_ms": 23.05,
+      "three_total_wall_ms": [
+        23.6,
+        23.05,
+        23.05
+      ],
+      "peak_separate_python_allocation_kib": 135.56
+    }
+  ]
+}

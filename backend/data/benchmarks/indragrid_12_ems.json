@@ -1,0 +1,17 @@
+{
+  "name": "IndraGrid-12 Synthetic 24-Hour EMS Case",
+  "provenance": "100% synthetic regional grid inspired by general Indian 50 Hz grid characteristics (CERC IEGC 2023)",
+  "dt_h": 1.0,
+  "generators": [
+    {"gen_id": 1, "bus_id": 1, "p_min_mw": 80.0, "p_max_mw": 300.0, "cost_a": 0.0, "cost_b": 2800.0, "cost_c": 0.0, "ramp_up_mw_h": 60.0, "ramp_down_mw_h": 60.0},
+    {"gen_id": 2, "bus_id": 2, "p_min_mw": 40.0, "p_max_mw": 200.0, "cost_a": 0.0, "cost_b": 3600.0, "cost_c": 0.0, "ramp_up_mw_h": 80.0, "ramp_down_mw_h": 80.0},
+    {"gen_id": 3, "bus_id": 5, "p_min_mw": 0.0, "p_max_mw": 150.0, "cost_a": 0.0, "cost_b": 5200.0, "cost_c": 0.0, "ramp_up_mw_h": 120.0, "ramp_down_mw_h": 120.0}
+  ],
+  "solar_plant": {"plant_id": 1, "bus_id": 7, "p_rated_dc_mw": 220.0, "p_inv_max_mw": 200.0, "gamma_per_c": -0.004, "noct_c": 45.0, "eta_inv": 0.96, "eta_sys": 0.88},
+  "wind_farm": {"farm_id": 1, "bus_id": 10, "p_rated_mw": 120.0, "v_in_ms": 3.0, "v_rated_ms": 12.0, "v_out_ms": 25.0},
+  "bess": {"bess_id": 1, "bus_id": 8, "e_cap_mwh": 400.0, "p_ch_max_mw": 100.0, "p_dis_max_mw": 100.0, "eta_ch": 0.94, "eta_dis": 0.94, "sigma_h": 0.001, "soc_min": 0.10, "soc_max": 0.90, "soc_init": 0.50},
+  "demand_mw": [260, 245, 235, 230, 240, 270, 310, 350, 380, 400, 410, 405, 395, 390, 400, 420, 450, 490, 520, 510, 470, 420, 350, 290],
+  "irradiance_w_m2": [0, 0, 0, 0, 0, 20, 140, 340, 560, 760, 890, 950, 940, 860, 710, 500, 260, 60, 0, 0, 0, 0, 0, 0],
+  "t_amb_c": [22, 21, 21, 20, 20, 21, 23, 26, 29, 32, 34, 36, 37, 37, 36, 35, 33, 30, 28, 26, 25, 24, 23, 22],
+  "wind_speed_ms": [7.5, 8.0, 8.2, 7.8, 7.0, 6.2, 5.5, 4.8, 4.2, 3.8, 3.5, 4.0, 4.5, 5.2, 6.0, 7.2, 8.8, 10.2, 11.5, 11.8, 11.0, 9.8, 8.6, 7.9]
+}

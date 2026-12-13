@@ -1,0 +1,18 @@
+Real Chromium (158.0.8127.109) production preview with fresh backend, isolated SQLite database.
+Command Centre: /optimize/ems HTTP 200 returned scientific result and experiment metadata
+Command Centre: genuine 1440 x 900 screenshot: 01-command-centre.png
+Grid Studio: /simulate/power-flow HTTP 200 returned scientific result and experiment metadata
+Grid Studio: genuine 1440 x 900 screenshot: 02-grid-studio.png
+Frequency Lab: /simulate/lfc HTTP 200 returned scientific result and experiment metadata
+Frequency Lab: genuine 1440 x 900 screenshot: 03-frequency-lab.png
+Dispatch Studio: /optimize/eld HTTP 200 returned scientific result and experiment metadata
+Dispatch Studio: /optimize/dc-opf HTTP 200 returned scientific result and experiment metadata
+Dispatch Studio: genuine 1440 x 900 screenshot: 04-dispatch-studio.png
+Renewable Lab: /optimize/ems HTTP 200 returned scientific result and experiment metadata
+Renewable Lab: genuine 1440 x 900 screenshot: 05-renewable-lab.png
+Decision Lab: /decision/compare HTTP 200 returned scientific result and experiment metadata
+Decision Lab: genuine 1440 x 900 screenshot: 06-decision-lab.png
+Research Centre: archive record JSON export parsed successfully
+Research Centre: archive record CSV export parsed successfully
+Research Centre: genuine 1440 x 900 screenshot: 07-research-centre.png
+15 live API routes in OpenAPI. 39 resources observed; 0 HTTP errors, 0 console/page exceptions or failed requests.

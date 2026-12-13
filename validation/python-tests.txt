@@ -1,0 +1,49 @@
+Isolated review checkout: python -m pytest -o addopts= -q -p no:cacheprovider
+Windows; CPython 3.12.10. Local path prefixes removed from dependency warnings.
+
+...................................                                      [100%]
+============================== warnings summary ===============================
+site-packages/fastapi\testclient.py:1
+  site-packages/fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+eon_api\app.py:171
+  backend/eon_api\app.py:171: DeprecationWarning: 
+          on_event is deprecated, use lifespan dependencies instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Dependencies](https://fastapi.tiangolo.com/advanced/lifespan/).
+          
+    @app.on_event("startup")
+
+site-packages/fastapi\applications.py:5037
+  site-packages/fastapi\applications.py:5037: DeprecationWarning: 
+          on_event is deprecated, use lifespan dependencies instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Dependencies](https://fastapi.tiangolo.com/advanced/lifespan/).
+          
+    return self.router.on_event(event_type)  # ty: ignore[deprecated]
+
+tests/test_api_integration.py::test_api_power_flow_ac_and_dc
+tests/test_per_unit_and_ybus.py::test_v03_ieee14_ybus_matches_pandapower
+tests/test_power_flow.py::test_v08_v09_v10_ieee_benchmarks_ac_pf[case14-IEEE 14-Bus]
+tests/test_power_flow.py::test_v08_v09_v10_ieee_benchmarks_ac_pf[case39-IEEE 39-Bus]
+tests/test_power_flow.py::test_v12_v13_dc_pf_and_zero_loss_invariant
+tests/test_power_flow.py::test_v12_v13_dc_pf_and_zero_loss_invariant
+tests/test_validation_and_robustness.py::test_v39_case39_runtime_and_memory_measurement
+  site-packages/pandapower\build_branch.py:525: DeprecationWarning: tap_dependency_table is missing in net, which is most probably due to unsupported net data. tap_dependency_table was introduced with pandapower 3.0 and replaced spline characteristics. Spline characteristics will still work, but they are deprecated and will be removed in future releases.
+    warnings.warn(DeprecationWarning("tap_dependency_table is missing in net, which is most probably due to "
+
+tests/test_api_integration.py::test_api_power_flow_ac_and_dc
+tests/test_per_unit_and_ybus.py::test_v03_ieee14_ybus_matches_pandapower
+tests/test_power_flow.py::test_v08_v09_v10_ieee_benchmarks_ac_pf[case14-IEEE 14-Bus]
+tests/test_power_flow.py::test_v08_v09_v10_ieee_benchmarks_ac_pf[case39-IEEE 39-Bus]
+tests/test_power_flow.py::test_v12_v13_dc_pf_and_zero_loss_invariant
+tests/test_power_flow.py::test_v12_v13_dc_pf_and_zero_loss_invariant
+tests/test_validation_and_robustness.py::test_v39_case39_runtime_and_memory_measurement
+  site-packages/pandapower\build_branch.py:1087: DeprecationWarning: tap_dependency_table is missing in net, which is most probably due to unsupported net data. tap_dependency_table was introduced with pandapower 3.0 and replaced spline characteristics. Spline characteristics will still work, but they are deprecated and will be removed in future releases.
+    warnings.warn(DeprecationWarning(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+35 passed, 17 warnings in 17.20s

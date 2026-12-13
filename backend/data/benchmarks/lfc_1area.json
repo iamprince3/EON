@@ -1,0 +1,19 @@
+{
+  "name": "Elgerd Single-Area LFC Benchmark",
+  "f_nominal_hz": 50.0,
+  "has_dynamic_params": true,
+  "provenance": "Academic single-area LFC benchmark (Elgerd 1982 / Kundur 1994)",
+  "areas": [
+    {
+      "area_id": 1,
+      "s_base_mva": 1000.0,
+      "h_s": 5.0,
+      "d_pu": 0.8,
+      "r_pu": 0.05,
+      "t_g_s": 0.08,
+      "t_t_s": 0.30,
+      "kp": 0.0,
+      "ki": 0.4
+    }
+  ]
+}

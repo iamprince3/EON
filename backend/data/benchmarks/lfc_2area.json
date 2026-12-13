@@ -1,0 +1,31 @@
+{
+  "name": "Elgerd Two-Area LFC Benchmark",
+  "f_nominal_hz": 50.0,
+  "has_dynamic_params": true,
+  "t12_pu_rad": 0.0867,
+  "provenance": "Academic two-area LFC benchmark (Elgerd 1982 / Ibraheem et al. 2005)",
+  "areas": [
+    {
+      "area_id": 1,
+      "s_base_mva": 2000.0,
+      "h_s": 5.0,
+      "d_pu": 0.6,
+      "r_pu": 0.05,
+      "t_g_s": 0.08,
+      "t_t_s": 0.30,
+      "kp": 0.0,
+      "ki": 0.3
+    },
+    {
+      "area_id": 2,
+      "s_base_mva": 2000.0,
+      "h_s": 5.0,
+      "d_pu": 0.6,
+      "r_pu": 0.05,
+      "t_g_s": 0.08,
+      "t_t_s": 0.30,
+      "kp": 0.0,
+      "ki": 0.3
+    }
+  ]
+}

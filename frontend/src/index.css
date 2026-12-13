@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --eon-bg: #F7F6F2;
+    --eon-surface: #FFFFFF;
+    --eon-text: #1E2421;
+    --eon-muted: #525B56;
+    --eon-accent: #059669;
+    --eon-accent-2: #0D9488;
+    --eon-border: #E2E4E0;
+    --eon-warn: #D97706;
+    --eon-err: #DC2626;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--eon-bg);
+    color: var(--eon-text);
+  }
+
+  .font-mono-num {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}

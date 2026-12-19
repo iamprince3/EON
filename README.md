@@ -13,6 +13,14 @@
 
 [Run locally](#run-locally) · [Seven workspaces](#seven-workspaces) · [Scientific evidence](#scientific-evidence) · [Engineering audit](EON_V1_ENGINEERING_AUDIT.md) · [Citation](CITATION.cff)
 
+## Watch the walkthrough
+
+[![Annotated EON walkthrough preview](docs/showcase/poster.png)](docs/showcase/walkthrough.mp4)
+
+[Watch the MP4](docs/showcase/walkthrough.mp4) · [View the animated GIF](docs/showcase/walkthrough.gif) · [Evidence gallery](docs/showcase/GALLERY.md) · [Engineering case study](docs/showcase/CASE_STUDY.md)
+
+The preview is an annotated edit of existing published screenshots and results, not a continuous screen recording.
+
 ## What EON does
 
 EON combines **AC/DC power flow, load frequency control, economic dispatch, DC optimal power flow, renewable and storage scheduling, and strategy comparison**. Researchers and students can rerun a case, inspect the assumptions behind its result, and distinguish three questions: Did the algorithm converge? Does the result satisfy the engineering constraints? Is it an optimum under the model?
